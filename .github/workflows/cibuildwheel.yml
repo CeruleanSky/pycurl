@@ -73,9 +73,9 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v6
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         with:
-          python-version: 3.16
+          python-version: 3.16.0-alpha.2
       - name: Install libcurl (for curl-config)
         run: |
           sudo apt-get update
@@ -103,9 +103,9 @@ jobs:
 
     steps:
       - uses: actions/checkout@v6
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         with:
-          python-version: 3.16
+          python-version: 3.16.0-alpha.2
 
       - uses: step-security/msvc-dev-cmd@v1
         if: runner.os == 'Windows'
