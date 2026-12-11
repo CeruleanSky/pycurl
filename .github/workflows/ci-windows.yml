@@ -30,7 +30,7 @@ jobs:
       matrix:
         os: ["windows-2025"]
         arch: ["x64"]
-        python-version: ["3.16"]
+        python-version: ["3.16.0-alpha.1"]
       fail-fast: false
     permissions:
       packages: write
@@ -41,7 +41,7 @@ jobs:
       with:
         arch: ${{ matrix.arch }}
     - name: Set up Python ${{ matrix.python-version }}
-      uses: actions/setup-python@v6
+      uses: actions/setup-python@v7
       with:
         python-version: ${{ matrix.python-version }}
         architecture: ${{ matrix.arch }}
