@@ -30,7 +30,7 @@ jobs:
       matrix:
         os: ["windows-2025"]
         arch: ["x64"]
-        python-version: ["3.16.0-alpha.1"]
+        python-version: ["3.16.0-alpha.2"]
       fail-fast: false
     permissions:
       packages: write
